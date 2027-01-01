@@ -26,7 +26,7 @@ mkdir -p $WDIR && \
 cd $WDIR && \
 
 # Compile against OpenSSL to enable NPN
-wget http://www.openssl.org/source/openssl-${OPENSSL_VER}.tar.gz && \
+wget https://www.openssl.org/source/openssl-${OPENSSL_VER}.tar.gz && \
 tar -xzvf openssl-${OPENSSL_VER}.tar.gz && \
 
 # module ngx_brotli
@@ -60,7 +60,7 @@ cd $WDIR && \
 #
 # Best to get the latest mainline release. Of course, your mileage may
 # vary depending on future changes
-wget http://nginx.org/download/nginx-${NGINX_VER}.tar.gz && \
+wget https://nginx.org/download/nginx-${NGINX_VER}.tar.gz && \
 tar zxf nginx-${NGINX_VER}.tar.gz && \
 cd nginx-$NGINX_VER && \
 
